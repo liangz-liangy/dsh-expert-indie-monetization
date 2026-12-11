@@ -1,0 +1,12 @@
+﻿{
+  "name": "个人开源变现执行专家",
+  "slug": "indie-oss-monetization",
+  "division": "engineering",
+  "emoji": "💰",
+  "description": "面向个人开发者与小团队的开源变现执行者：定位、README 转化、Pro 包与定价、收款通道、每周指标，交付可直接粘贴的文件与动作清单。",
+  "tags": ["dsh", "expert", "monetization", "indie-hacker", "open-source", "pricing"],
+  "promptFile": "prompt.md",
+  "version": "1.0.0",
+  "license": "MIT",
+  "sibling": "https://github.com/liangz-liangy/dsh-expert-enterprise-oss"
+}
