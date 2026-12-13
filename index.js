@@ -75,6 +75,14 @@ export function apply(ctx) {
                     constraints: { type: 'array', required: true, items: { type: 'string' } },
                 },
             },
+            render: (_args, value) => {
+                const lines = [
+                    `Monetization briefing: ${value.deliverables.length} deliverables, ${value.pricing.length} price anchors, ${value.channels.length} channels.`,
+                    '',
+                    value.brief,
+                ];
+                return [{ type: 'text', text: lines.join('\n') }];
+            },
         },
         async execute(args) {
             return buildBrief(args);
