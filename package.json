@@ -1,0 +1,23 @@
+﻿{
+  "name": "dsh-expert-indie-monetization",
+  "version": "1.1.0",
+  "description": "Indie open-source monetization expert as a Harness tool: what to sell first, where to publish, what to charge.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "brief.js", "prompt.md", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "README.md", "LICENSE"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0"
+  },
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "monetization", "indie-hacker", "open-source", "pricing"],
+  "license": "MIT",
+  "engines": { "node": ">=22.3" }
+}
